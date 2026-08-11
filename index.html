@@ -14,10 +14,18 @@
   </head>
   <body>
     <header class="site-header">
-      <div class="'wrapper" data-width="wide">
+      <div class="wrapper" data-width="wide">
         <div class="site-header__inner">
           <img src="/assets/fungi-finders.svg" alt="Fungi finders" />
-          <nav class="primary-navigation">
+          <button aria-controls="primary-nav">
+            <span class="visually-hidden">Menu</span>
+            <img src="/assets/hamburger.svg" alt="" />
+          </button>
+          <nav
+            id="primary-nav"
+            aria-expanded="false"
+            class="primary-navigation"
+          >
             <ul role="list">
               <li><a href="/">Discover</a></li>
               <li><a href="#">Mushroom Guide</a></li>
