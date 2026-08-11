@@ -254,7 +254,7 @@
     cursor: pointer;
     background: transparent;
     border: 0;
-
+    display: none;
     img {
       border-radius: 0;
     }
@@ -272,6 +272,7 @@
     }
 
     @media (width < 760px) {
+      display: none;
       position: absolute;
       top: 0;
       right: 0;
@@ -293,6 +294,16 @@
         padding-block-start: 2rem;
         border-top: 2px solid var(--background-accent-light);
       }
+
+      [aria-expanded="true"] + & {
+        display: block;
+      }
+    }
+  }
+
+  @media (width < 760px) {
+    [aria-controls="primary-nav"] {
+      display: block;
     }
   }
 
